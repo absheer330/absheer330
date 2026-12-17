@@ -14,6 +14,7 @@
 
 - 🎓 Second-year Practical Software Engineering student at the Technion (evening track)
 - 💻 Also taking a Full Stack Development course
+- 📞 Currently working in customer service at Cal (Israeli credit card company)
 - 🥊 Kickboxing coach: years of training kids and adults taught me patience, leadership and quick decisions
 - 🤝 Experienced in high-pressure, people-facing work, from patient care to restaurant service
 - 🌍 Arabic (native) · Hebrew (very good) · English (good)
